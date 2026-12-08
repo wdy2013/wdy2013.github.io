@@ -1242,7 +1242,7 @@
           <div class="divider"></div>
           <div class="title-text">
             <div class="breadcrumb">宝丰人 › 企业文化践行 › 政策热点学习</div>
-            <div class="main-title">2026年11月政策热点学习试题分享</div>
+            <div class="main-title">2026年12月政策热点学习试题分享</div>
           </div>
         </div>
       </div>
@@ -1317,188 +1317,162 @@
 
     <script>
       // 题目数据
-      const questions = [
-        {
-          id: 1,
-          type: "single",
-          question:
-            "1.《中共中央国务院关于发展新质生产力的意见》指出，发展新质生产力是推动高质量发展的（）。",
-          options: [
-            { text: "根本动力和主要抓手", correct: false },
-            { text: "战略支撑和关键环节", correct: false },
-            { text: "内在要求和重要着力点", correct: true },
-            { text: "基础条件和根本保障", correct: false },
-          ],
-        },
-        {
-          id: 2,
-          type: "single",
-          question:
-            "2.发展新质生产力，以科技创新为引领，以（）大幅提升为核心标志。",
-          options: [
-            { text: "全社会研发投入", correct: false },
-            { text: "全要素生产率", correct: true },
-            { text: "制造业增加值", correct: false },
-            { text: "高新技术产业产值", correct: false },
-          ],
-        },
-        {
-          id: 3,
-          type: "single",
-          question:
-            "3.发展新质生产力，要坚持创新主导、改革为要、因地制宜、先立后破，坚持（）。",
-          options: [
-            { text: "高速增长、规模扩张、全面布局", correct: false },
-            { text: "智能化、绿色化、融合化", correct: false },
-            { text: "高投入、高产出、高效益", correct: false },
-            { text: "高技术、高效能、高质量", correct: true },
-          ],
-        },
-        {
-          id: 4,
-          type: "single",
-          question:
-            "4.加强原创性颠覆性科技创新，要坚持“四个面向”，下列不属于“四个面向”的是（）。",
-          options: [
-            { text: "面向世界科技前沿", correct: false },
-            { text: "面向经济主战场", correct: false },
-            { text: "面向国际科技合作", correct: true },
-            { text: "面向人民生命健康", correct: false },
-          ],
-        },
-        {
-          id: 5,
-          type: "single",
-          question:
-            "5.强化企业科技创新主体地位，要建立（），强化企业科技投入主导作用。",
-          options: [
-            { text: "企业创新风险补偿机制", correct: false },
-            { text: "企业研发准备金制度", correct: true },
-            { text: "企业技术改造专项基金", correct: false },
-            { text: "企业科技成果转化基金", correct: false },
-          ],
-        },
-        {
-          id: 6,
-          type: "single",
-          question:
-            "6.加速科技成果向现实生产力转化，要以（）引领科研范式变革，助力提升科研效率。",
-          options: [
-            { text: "区块链", correct: false },
-            { text: "大数据", correct: false },
-            { text: "人工智能", correct: true },
-            { text: "量子计算", correct: false },
-          ],
-        },
-        {
-          id: 7,
-          type: "single",
-          question:
-            "7.改造提升传统产业，要巩固提升矿业、冶金、化工、轻工、纺织、机械、船舶、建筑等产业在（）中的地位和竞争力。",
-          options: [
-            { text: "全球产业分工", correct: true },
-            { text: "国内产业分工", correct: false },
-            { text: "区域产业协作", correct: false },
-            { text: "国际产业链上游", correct: false },
-          ],
-        },
-        {
-          id: 8,
-          type: "single",
-          question:
-            "8.培育壮大新兴产业，要深化产业内、产品内专业分工，促进跨行业跨区域融合，避免（）。",
-          options: [
-            { text: "同质化竞争", correct: false },
-            { text: "低水平重复建设", correct: false },
-            { text: "产能过剩", correct: false },
-            { text: "“内卷式”竞争", correct: true },
-          ],
-        },
-        {
-          id: 9,
-          type: "single",
-          question:
-            "9.前瞻布局未来产业，推动量子科技、生物制造、氢能和核聚变能、脑机接口、具身智能、（）等未来产业发展。",
-          options: [
-            { text: "第六代移动通信", correct: true },
-            { text: "第五代移动通信", correct: false },
-            { text: "卫星互联网", correct: false },
-            { text: "元宇宙", correct: false },
-          ],
-        },
-        {
-          id: 10,
-          type: "single",
-          question:
-            "10.全面实施“人工智能+”行动，加快人工智能等数智技术创新，突破基础理论和核心技术，强化（）等高效供给。",
-          options: [
-            { text: "芯片、网络、平台", correct: false },
-            { text: "算力、算法、数据", correct: true },
-            { text: "人才、资金、场景", correct: false },
-            { text: "数据、标准、算力", correct: false },
-          ],
-        },
-        {
-          id: 11,
-          type: "single",
-          question:
-            "11.构建绿色低碳循环发展经济体系，要坚持源头减量、过程控制、末端高效治理相结合，建设一批（）。",
-          options: [
-            { text: "绿色工厂和绿色园区", correct: false },
-            { text: "低碳社区和园区", correct: false },
-            { text: "零碳工厂和园区", correct: true },
-            { text: "循环经济示范园区", correct: false },
-          ],
-        },
-        {
-          id: 12,
-          type: "single",
-          question:
-            "12.健全生态产品价值实现机制，全面实施（）双控制度，加快健全碳排放统计核算体系。",
-          options: [
-            { text: "污染物排放总量和浓度", correct: false },
-            { text: "能耗总量和强度", correct: false },
-            { text: "用水总量和强度", correct: false },
-            { text: "碳排放总量和强度", correct: true },
-          ],
-        },
-        {
-          id: 13,
-          type: "single",
-          question:
-            "13.加大金融创新产品供给，要完善长期资本投早、投小、投长期、（）的支持政策，壮大耐心资本。",
-          options: [
-            { text: "投基础设施", correct: false },
-            { text: "投绿色产业", correct: false },
-            { text: "投硬科技", correct: true },
-            { text: "投民生领域", correct: false },
-          ],
-        },
-        {
-          id: 14,
-          type: "single",
-          question:
-            "14.深化人才工作机制创新，要健全（）职业技能等级制度，畅通产业工人向上发展通道。",
-          options: [
-            { text: "“新八级工”", correct: true },
-            { text: "“八级工”", correct: false },
-            { text: "“首席技师”", correct: false },
-            { text: "“技能等级认定”", correct: false },
-          ],
-        },
-        {
-          id: 15,
-          type: "single",
-          question:
-            "15.加强组织实施，要坚持先立后破、稳中求进，不能脱实向虚、贪大求全、搞泡沫化，不能出现（）现象。",
-          options: [
-            { text: "低端锁定", correct: false },
-            { text: "产业空心化或产业断层", correct: true },
-            { text: "产能过剩", correct: false },
-            { text: "同质化竞争", correct: false },
-          ],
-        },
-      ];
+const questions = [
+  {
+    id: 1,
+    type: "single",
+    question: "习近平党建思想是（）的重要组成部分，为深入推进新时代党的建设新的伟大工程提供根本遵循和行动指南。",
+    options: [
+      { text: "习近平新时代中国特色社会主义思想", correct: true },
+      { text: "马克思主义建党学说", correct: false },
+      { text: "中国特色社会主义理论体系", correct: false },
+      { text: "党的创新理论体系", correct: false }
+    ]
+  },
+  {
+    id: 2,
+    type: "single",
+    question: "党找到（）和“自我革命”两个跳出治乱兴衰历史周期率的答案。",
+    options: [
+      { text: "让人民来监督政府", correct: true },
+      { text: "全面从严治党", correct: false },
+      { text: "勇于自我批评", correct: false },
+      { text: "依规治党", correct: false }
+    ]
+  },
+  {
+    id: 3,
+    type: "single",
+    question: "增强党性是全面从严治党的（），必须把加强党性修养作为终身课题。",
+    options: [
+      { text: "重要方略", correct: false },
+      { text: "有力举措", correct: false },
+      { text: "根本性任务", correct: true },
+      { text: "长远之策", correct: false }
+    ]
+  },
+  {
+    id: 4,
+    type: "single",
+    question: "民主集中制是党的（），贯彻执行民主集中制是全面从严治党的内在要求。",
+    options: [
+      { text: "根本工作方法", correct: false },
+      { text: "根本领导体制", correct: false },
+      { text: "根本组织原则和领导制度", correct: true },
+      { text: "根本行为规范", correct: false }
+    ]
+  },
+  {
+    id: 5,
+    type: "single",
+    question: "全面从严治党关键在（），必须贯彻新时代党的组织路线，建设高素质干部队伍。",
+    options: [
+      { text: "从严治吏", correct: true },
+      { text: "制度建设", correct: false },
+      { text: "教育引导", correct: false },
+      { text: "监督执纪", correct: false }
+    ]
+  },
+  {
+    id: 6,
+    type: "single",
+    question: "（）是全面从严治党的主体，必须体系化推进各层级各领域党组织建设。",
+    options: [
+      { text: "全体党员", correct: false },
+      { text: "领导干部", correct: false },
+      { text: "纪检监察机关", correct: false },
+      { text: "党的各级组织", correct: true }
+    ]
+  },
+  {
+    id: 7,
+    type: "single",
+    question: "正风肃纪是全面从严治党的（），必须坚持党性党风党纪一起抓、正风肃纪反腐相贯通。",
+    options: [
+      { text: "长远之策", correct: false },
+      { text: "重要方略", correct: false },
+      { text: "有力举措", correct: true },
+      { text: "根本性任务", correct: false }
+    ]
+  },
+  {
+    id: 8,
+    type: "single",
+    question: "一体推进不敢腐不能腐不想腐是全面从严治党的（）和反腐败斗争的基本方针。",
+    options: [
+      { text: "内在要求", correct: false },
+      { text: "重要方略", correct: true },
+      { text: "政治优势", correct: false },
+      { text: "制度保障", correct: false }
+    ]
+  },
+  {
+    id: 9,
+    type: "single",
+    question: "加强党内法规制度建设是全面从严治党的（ ），必须坚持把党章作为全党的根本行为规范。",
+    options: [
+      { text: "内在要求、基本方针", correct: false },
+      { text: "重要方略、有力举措", correct: false },
+      { text: "长远之策、根本之策", correct: true },
+      { text: "根本任务、制度保障", correct: false }
+    ]
+  },
+  {
+    id: 10,
+    type: "single",
+    question: "中国共产党第二十一次全国代表大会于（）在北京召开。",
+    options: [
+      { text: "2027年上半年", correct: false },
+      { text: "2027 年下半年", correct: true },
+      { text: "2028年上半年", correct: false },
+      { text: "2026年下半年", correct: false }
+    ]
+  },
+  {
+    id: 11,
+    type: "single",
+    question: "持之以恒推进全面从严治党遵循的原则是：坚持服务使命任务，坚持以党的政治建设为统领，坚持全面从严，坚持问题导向，坚持守正创新，（ ），坚持依规治党。",
+    options: [
+      { text: "坚持标本兼治", correct: false },
+      { text: "坚持以上率下", correct: false },
+      { text: "坚持系统施治", correct: true },
+      { text: "坚持依宪执政", correct: false }
+    ]
+  },
+  {
+    id: 12,
+    type: "single",
+    question: "党面临的“四大考验”和“四种危险”是（ ）的，必须从巩固党的长期执政地位、实现中华民族伟大复兴的战略高度认识持之以恒推进全面从严治党的重大意义。",
+    options: [
+      { text: "阶段性、局部性", correct: false },
+      { text: "长期的、复杂的、严峻的", correct: true },
+      { text: "暂时的、可克服的", correct: false },
+      { text: "偶发的、可防的", correct: false }
+    ]
+  },
+  {
+    id: 13,
+    type: "single",
+    question: "深入学习贯彻党的二十届五中全会精神是当前和今后一个时期全党的（ ），要持续在解决突出问题上下功夫，推动《决定》各项部署落到实处。",
+    options: [
+      { text: "重大政治任务", correct: true },
+      { text: "中心工作", correct: false },
+      { text: "首要任务", correct: false },
+      { text: "根本任务", correct: false }
+    ]
+  },
+  {
+    id: 14,
+    type: "single",
+    question: "全体党员、干部必须增强党的意识、党员意识、（），把加强党性修养作为终身课题。",
+    options: [
+      { text: "宗旨意识", correct: false },
+      { text: "忧患意识", correct: false },
+      { text: "先锋队意识", correct: true },
+      { text: "责任意识", correct: false }
+    ]
+  }
+];
       // 当前显示的题目ID
       let currentQuestionId = 0;
       let currentSlideIndex = 0;
